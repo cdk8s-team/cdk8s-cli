@@ -3512,10 +3512,10 @@ json-stable-stringify-without-jsonify@^1.0.1:
   resolved "https://registry.yarnpkg.com/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz#9db7b59496ad3f3cfef30a75142d2d930ad72651"
   integrity sha512-Bdboy+l7tA3OGW6FjyFHWkP5LuByj1Tk33Ljyq0axyzdk9//JSi2u3fP1QSmd1KNwq6VOKYGlAu87CisVir6Pw==
 
-json2jsii@0.5.19:
-  version "0.5.19"
-  resolved "https://registry.yarnpkg.com/json2jsii/-/json2jsii-0.5.19.tgz#94e48dc80f64c4f14869bb7958b4b7997f721f19"
-  integrity sha512-MmLACPSLsINCoQETUt7/cX/jPI3jiY7waum2I+bbv9vNxR440q66FfCMlWN/8+71InA5gjzOttx+uJEef9ispg==
+json2jsii@0.5.21:
+  version "0.5.21"
+  resolved "https://registry.yarnpkg.com/json2jsii/-/json2jsii-0.5.21.tgz#58dada096dc4758d7c78f9c30d3cc086060cd3a2"
+  integrity sha512-R9rJEiHSEKWVF6Zx/xpyZmQJX2dXFObrHfiUzFuH1CZzyXFHXlIzZ1HCLrXhs3oLPkYRGbaTHxHZG8zJkOZdyQ==
   dependencies:
     camelcase "^6.3.0"
     json-schema "^0.4.0"
