@@ -270,10 +270,10 @@
   resolved "https://registry.yarnpkg.com/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz#75a2e8b51cb758a7553d6804a5932d7aace75c39"
   integrity sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==
 
-"@cdk8s/projen-common@^0.1.60":
-  version "0.1.60"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.60.tgz#ae01b52d24fd7d75166faffd2be6cde03c1a5c04"
-  integrity sha512-4bXM7Q5wLImCZaHCHk7/+KuG5ihi3XejjNl52+X54vozbicN1gCkuGreQdfpq5azNnlgxLQA1yEmzEaayt4blw==
+"@cdk8s/projen-common@^0.1.62":
+  version "0.1.62"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.62.tgz#7225eac86c95b561fd83f9cd3703f5a598a3e48a"
+  integrity sha512-bd9fM3dXpxKNNPzTABN99qTsv+mUR9MyEjtawSUVuqV90NPlDy0/zNZb/vyWKM+svIMp1a2CLBfY29xwObUciA==
   dependencies:
     codemaker "^1.143.0"
     deepmerge "^4.3.1"
@@ -4080,10 +4080,10 @@ pretty-format@^29.0.0, pretty-format@^29.7.0:
     ansi-styles "^5.0.0"
     react-is "^18.0.0"
 
-projen@^0.105.25:
-  version "0.105.25"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.25.tgz#e320907c5e9f8fd111cd38128b50e0a53e62345f"
-  integrity sha512-RzXlOGIh7wp8FBwnhMCtL8nJkfImOAvn5hY6pE6x27GLu/Aa5Zb1WfghYEPXmeuWpQPC54d2pPcKwEwBT68ubw==
+projen@^0.105.28:
+  version "0.105.28"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.28.tgz#d162fc309d750db5aa713d17989ad6030cf6fe5b"
+  integrity sha512-P1C5UxUULrKeLEV2n+t+Rb7R48cyHLSvJx4cyRuhLLi1+KYxP3iYPaFYYkNgoWFO7FFvEJ7onIAGKt5wcZzjAQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -4111,9 +4111,9 @@ prompts@^2.0.1:
     sisteransi "^1.0.5"
 
 properties-file@^5.0.7:
-  version "5.0.7"
-  resolved "https://registry.yarnpkg.com/properties-file/-/properties-file-5.0.7.tgz#9e3ea91e9acc013120a477de76e92f9a948f7f28"
-  integrity sha512-Hoae9SnNTJebHujv5gdOtb7stArj27GcKzWxerrQgjuHasE+VT7G10Q6rR2wRWTjaACkT4zRigAtqnkMOz9BIA==
+  version "5.0.8"
+  resolved "https://registry.yarnpkg.com/properties-file/-/properties-file-5.0.8.tgz#c64e02d8026b491422b8c3e2be213140bf2c3fe6"
+  integrity sha512-IF5xMPUA0skzvA7usYHIkR1i4AO85g4GhXckminamCGcC9mgeS3oHSt9d4G28S19zm+UiMLVGuT+A1hyA4eKkg==
 
 punycode@^2.1.0:
   version "2.3.1"
