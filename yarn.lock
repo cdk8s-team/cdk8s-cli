@@ -1468,12 +1468,12 @@ cdk8s-plus-33@^2.5.63:
   dependencies:
     minimatch "^9.0.9"
 
-cdk8s@^2.70.131:
-  version "2.70.131"
-  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.131.tgz#35cc8eca02cab769bc5dc995f49273ac464736d1"
-  integrity sha512-yg87IKx4zkKMErsvDDfPOcUvBAuHDE8yDTFh8Nh3psYcxfCcL13yU0wYgtnfPvR6mfYyC5Hn5ZLGAQMBmhCGzQ==
+cdk8s@^2.70.132:
+  version "2.70.132"
+  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.132.tgz#c4f2bdcea44b1bf3e8eff6f1ef730eb834e78c0a"
+  integrity sha512-JRt+wP21CwvvZ1yr6SR7hM+FyM6KOfx5VoBairyaKYfq7HAYbBk2vcqc/TI7Qty5JbAsAzNtrJcV5ByHK6NTug==
   dependencies:
-    fast-json-patch "^3.1.2"
+    fast-json-patch "^3.1.3"
     follow-redirects "^1.16.3"
     yaml "2.9.1"
 
@@ -2262,7 +2262,7 @@ fast-glob@^3.3.3:
     merge2 "^1.3.0"
     micromatch "^4.0.8"
 
-fast-json-patch@^3.1.2, fast-json-patch@^3.1.3:
+fast-json-patch@^3.1.3:
   version "3.1.3"
   resolved "https://registry.yarnpkg.com/fast-json-patch/-/fast-json-patch-3.1.3.tgz#e89d32619cfe085b0c234d15646bd8dc18a621b3"
   integrity sha512-Z9RYMY9uZEL5cRwwTkYIbavE0fKOnbqptnosQHPMTPr5hZDI4slZr8CRTdDwqwNgvL4e0VVGhKUVSQB7Ip4AKw==
