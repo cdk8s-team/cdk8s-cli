@@ -48,7 +48,7 @@ const project = new Cdk8sTeamTypeScriptProject({
     'sscaff',
     'yaml',
     'yargs@^15',
-    'json2jsii@0.5.19',
+    'json2jsii@0.5.21',
     'colors',
     'ajv',
     'table',
