@@ -1486,10 +1486,10 @@ cdk8s-plus-33@^2.5.63:
   dependencies:
     minimatch "^9.0.9"
 
-cdk8s@^2.70.146:
-  version "2.70.146"
-  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.146.tgz#af51e9207fa96abd52d8f14b77d8668e80601b7c"
-  integrity sha512-T0tjWWf8fNhkjYyGGPFDs8HYCqZYPWL3zWEove2B/UYgdodVXVfx3KvQPWlpfGUj/HJ9lieMHc8y5tTZnI1UWQ==
+cdk8s@^2.70.147:
+  version "2.70.147"
+  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.147.tgz#0bb9cdf9cbaef4cc4430532e1fc5ec7aa20cb3c6"
+  integrity sha512-Jmagq+6blTQ747KVZOP9odZNj3rZhcYBLdUa6daC9R9iaBS8qyGvm+B7hvTiv58fI23VUqtYCR5LMtOtS40dJg==
   dependencies:
     fast-json-patch "^3.2.1"
     follow-redirects "^1.16.3"
