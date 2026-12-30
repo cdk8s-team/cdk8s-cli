@@ -1491,10 +1491,10 @@ cdk8s-plus-33@^2.5.63:
   dependencies:
     minimatch "^9.0.9"
 
-cdk8s@^2.70.147:
-  version "2.70.147"
-  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.147.tgz#0bb9cdf9cbaef4cc4430532e1fc5ec7aa20cb3c6"
-  integrity sha512-Jmagq+6blTQ747KVZOP9odZNj3rZhcYBLdUa6daC9R9iaBS8qyGvm+B7hvTiv58fI23VUqtYCR5LMtOtS40dJg==
+cdk8s@^2.70.148:
+  version "2.70.148"
+  resolved "https://registry.yarnpkg.com/cdk8s/-/cdk8s-2.70.148.tgz#f69b430f7a9756b50415cc6b64111a330d1838cf"
+  integrity sha512-ryj0wqrs+Y+lvLHYGa7Cgl7rErssTkotZfy8/N8Z8WcAJUcXLXTIhLL514ojL/k4H5zkhrb7p6JSXZsIJL7OAg==
   dependencies:
     fast-json-patch "^3.2.1"
     follow-redirects "^1.16.3"
@@ -3519,9 +3519,9 @@ json-schema-traverse@^0.4.1:
   integrity sha512-xbbCH5dCYU5T8LcEhhuh7HJ88HXuW3qsI3Y0zOZFKfZEHcpWiHU/Jxzk629Brsab/mMiHQti9wMP+845RPe3Vg==
 
 json-schema-traverse@^1.0.0:
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz#ae7bcb3656ab77a73ba5c49bf654f38e6b6860e2"
-  integrity sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.1.0.tgz#4d3bc117e252219f077621ac5964f496ccc3ab3e"
+  integrity sha512-//F+WGC8uFp9ueYWUKQhHohF6O7Gud7No1BI/o8OsZ/i/m3AshiQbfgyz3tsTrdpATdM9o8/ngzoK2OmGRGeWw==
 
 json-schema@^0.4.0:
   version "0.4.0"
